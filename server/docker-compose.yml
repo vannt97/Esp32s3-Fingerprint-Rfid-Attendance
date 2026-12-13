@@ -1,3 +1,5 @@
+name: fingerprint-attendance
+
 services:
   db:
     image: postgres:17-alpine
